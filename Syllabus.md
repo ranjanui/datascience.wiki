@@ -59,9 +59,42 @@
 1. Related to data mining, pattern recognition, statistical learning etc.
 2. Supervised learning vs unsupervised learning
    a. Supervised Learning: Task of creating a function/relationship from training data which has one or more explicit output(dependent variables), also indicated as data that is labeled. This can then be used to map new instances of the inputs.
-     * regression (different from regression analysis)
+     * regression (different from regression analysis) - Continous quantitative
      * classification
 
    b. Unsupervised Learning: Task of creating a pattern of data which has no explicit measure or signal guiding us. The data is unlabelled.
  
+## Supervised Learning
+### Tools & Techniques
+* Advanced application in Regression
+* Logistic Regression
+* K-NN Model
+* Classification & Regression Tree
+* Support Vector Machine
+* Linear and Quadratic Discriminant analysis
+* Artificial Neural Network
+* Ensembel Method
+
+### Concept: 
+* Regularization
+* Dimensionality Reduction
+* Cross Validation etc
+
+## Unsupervised Learning
+1 **Clustring** The task of grouping of set of objects into clusters(Group) based on their similarities, defined across the common set of attributes, & features
+  * Ex: Biology (Grouping of genes), Medicine (Variants of Disease),  Business (Customers) etc
+
+2. Association Rule Mining (ARM) (Market Basket Analysis)
+  * Identifying Relationship between features across a set of object
+  * The market-based application. eg: {coffee, milk} -> {suger}
+  * The challanges of candidate generation and rule evaluation
+
+# Creating Data
+* Design o fexperiment
+* Active learning
+* Reinforcement learning - Bandit Problem
+
+# Additional Topic
+* Challanges for big data analytics
+* Deep learning
 
