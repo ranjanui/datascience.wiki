@@ -1,3 +1,4 @@
+* Cheatsheet: ref [https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5](https://medium.com/@kailashahirwar/essential-cheat-sheets-for-machine-learning-and-deep-learning-researchers-efb6a8ebd2e5)
 # High-Level Syllabus
 * Database Design And Application
 * Distributed Data System
